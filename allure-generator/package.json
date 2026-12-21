@@ -9,6 +9,13 @@
   },
   "author": "Dmitry Baev",
   "license": "Apache-2.0",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "<26 || ^26.15.1 || >=27.0.0-alpha.0.4.0",
+      "onFail": "error"
+    }
+  },
   "devDependencies": {
     "@playwright/test": "^1.65.0",
     "@types/d3-array": "^3.2.2",
@@ -35,7 +42,7 @@
     "sass": "^1.108.0",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
-    "vite": "8.3.6"
+    "vite": "8.3.7"
   },
   "dependencies": {
     "d3-array": "^3.2.5",
